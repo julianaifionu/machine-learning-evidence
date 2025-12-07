@@ -1,0 +1,7 @@
+{
+	"input_data": {
+		"columns": ["Date", "DayOfWeek", "Month", "Temperature", "Rainfall"],
+		"index": [0],
+		"data": [["2024-04-15", "Monday", "April", 54.6, 0.33]]
+	}
+}
